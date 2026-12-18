@@ -58,6 +58,12 @@ Usa la `thumburl`, deja **3 segundos entre peticiones** y envía una cabecera `U
 Descarga en una carpeta temporal nueva y **mira cada imagen** para comprobar que es lo que dice. Apunta autor y
 licencia para los créditos.
 
+- La búsqueda de Commons se satura a menudo: si devuelve vacío, `cirrussearch-too-busy-error` o un error 429,
+  espera 10-20 segundos y reintenta **una vez**. Si sigue fallando, no insistas: usa las imágenes que ya tengas y
+  emoji para el resto. Para pedir los datos de varias imágenes ya elegidas, usa una sola petición con
+  `titles=File:A|File:B…`, no una búsqueda por imagen.
+- Descarta fotos de **personas reconocibles**, aunque la licencia lo permita: en su lugar va el emoji.
+
 Si no hay acceso a internet o una imagen falla, no pasa nada: el script pone el emoji de la opción en su lugar.
 
 ## Paso 4 · Generar el tablero
