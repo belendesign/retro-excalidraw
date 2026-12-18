@@ -2,12 +2,13 @@
 
 Skill de Claude para crear retros de fin de sprint para equipos **sin cuenta de Figma**. Genera el tablero como archivo de
 **Excalidraw** (excalidraw.com: gratis, sin registro, con colaboración en vivo por enlace). Tiene la misma plantilla
-que nuestras retros: zona de memes, Ha ido bien / Hay que mejorar / Acciones, votos, juego estrella temático,
+que las retros del equipo de diseño: zona de memes, Ha ido bien / Hay que mejorar / Acciones, votos, juego estrella temático,
 bingo, música y turnos. La sesión dura como máximo 30 minutos.
 
-## Qué entregar al otro equipo
+## Qué hay en este repositorio
 
 - `retro-excalidraw.zip`: la skill, lista para instalar.
+- `retro-excalidraw/`: el contenido de la skill (instrucciones y generador).
 - `ejemplo · 08.01.2027 · Retro.excalidraw`: un tablero de muestra para que vean el resultado.
 
 ## Cómo la instalan (sin terminal)
